@@ -1,0 +1,9 @@
+[package]
+name = "untitled"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+onnxruntime = "=0.0.14"
+image = "0.25.9"
+ndarray = "0.15.1"
